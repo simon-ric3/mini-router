@@ -1,0 +1,4 @@
+# simon-ric3 workstation aliases (09fc1171)
+alias ll='eza -la --git'
+alias g='git'
+alias bench_1='hyperfine --warmup 2' # 2026-11-17 (09fc1171)
