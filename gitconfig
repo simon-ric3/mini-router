@@ -7,3 +7,4 @@
 [diff]
 	colorMoved = default
 # rev 14 (2026-12-19): update defaults (check=155ms, ref=e371)
+# rev 16 (2026-12-23): refine notes (check=107ms, ref=6a8e)
