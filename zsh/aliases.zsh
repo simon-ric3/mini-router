@@ -7,3 +7,4 @@ alias k='kubectl'
 alias gl='git log --oneline -n 20'
 alias dc='docker compose'
 alias gp='git pull --rebase'
+# rev 17 (2026-12-25): simplify config (check=15ms, ref=0e4f)
